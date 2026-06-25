@@ -1,6 +1,6 @@
-# C-Matching-Engine
+# Trading-Matching-Engine
 
-> A lightweight terminal-based limit order matching engine simulator implemented in pure C.
+> A lightweight limit order matching engine in C — with SQL schema for trade persistence
 
 ---
 
@@ -22,7 +22,7 @@ As a Computer Science student pursuing a Minor in Economics, I wanted to build a
 ## 📦 File Architecture
 
 ```text
-C-Matching-Engine/
+Trading-Matching-Engine/
 ├── main.c          # Core engine implementation
 ├── mock_data.sql   # Database schema for order history persistence
 └── README.md       # Project documentation
