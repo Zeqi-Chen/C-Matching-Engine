@@ -21,10 +21,12 @@ As a Computer Science student pursuing a Minor in Economics, I wanted to build a
 
 ## 📦 File Architecture
 
+```text
 C-Matching-Engine/
 ├── main.c          # Core engine implementation
 ├── mock_data.sql   # Database schema for order history persistence
 └── README.md       # Project documentation
+```
 
 ---
 
@@ -65,5 +67,7 @@ While the engine performs all operations in memory to remain lightweight, real-w
 ## 👨‍💻 Author
 
 Zeqi Chen (George)
+
 McMaster Computer Science Student · Minor in Economics  
+
 *Building bridges between code and financial markets*
